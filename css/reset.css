@@ -1,0 +1,19 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul, ol{
+  list-style: none;
+}
+a{
+  text-decoration: none;
+  color: inherit;
+  user-select: none;/*글자 선택 안되게 해줌*/
+}
+::placeholder{
+  font-family: inherit;
+  font-size: inherit;
+  color: #999;
+}
+/*초기화*/
